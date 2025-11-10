@@ -1,0 +1,14 @@
+syntax = "proto3";
+package gbitchain.gbt.v1;
+
+import "amino/amino.proto";
+import "gogoproto/gogo.proto";
+
+option go_package = "gbit-chain/x/gbt/types";
+
+// Params defines the parameters for the module.
+message Params {
+  option (amino.name) = "gbitchain/x/gbt/Params";
+  option (gogoproto.equal) = true;
+  
+}
